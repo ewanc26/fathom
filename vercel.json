@@ -1,4 +1,11 @@
 {
+  "git": {
+    "deploymentEnabled": {
+      "*": false,
+      "**": false,
+      "main": true
+    }
+  },
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "outputDirectory": "website",
   "trailingSlash": true
