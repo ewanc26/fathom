@@ -1,3 +1,7 @@
+> **Archived.** This project is archived and unmaintained as of December 2026.
+> Ewan does not plan to maintain it. The code remains available as it stands,
+> but issues and pull requests will not be actioned.
+
 <p align="center">
   <img src="docs/images/app-icon.png" alt="Fathom" width="180">
 </p>
